@@ -1,3 +1,5 @@
+
+
 # PaDiM-EfficientNet
 
 There are two differences from the existing [PaDiM code](https://github.com/xiahaifeng1995/PaDiM-Anomaly-Detection-Localization-master). 
@@ -18,7 +20,7 @@ MVTec AD datasets : Download from [MVTec website](https://www.mvtec.com/company/
 ## Usage
 ```bash
 # training
-python main.py -d mvtec_anomaly_detection/ -s results --training
+python main.py -d mvtec_anomaly_detection/ -s results -a b7 --training
 # test -> exclude --training option
 ```
 
